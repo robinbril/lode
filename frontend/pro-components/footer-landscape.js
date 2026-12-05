@@ -1,0 +1,2 @@
+// Module 448463
+{"use strict";var t=e.i(843476),i=e.i(140856);e.s(["FooterLandscapePreview",0,function(){return(0,t.jsx)(i.FooterLandscape,{})}])},46172,function(e){e.n(e.i(448463))},96315,e=>{"use strict";var t=e.i(456420);let i={name:"mail",size:24,node:[["path",{d:"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7",key:"132q7q"}],["rect",{x:"2",y:"4",width:"20",height:"16",rx:"2",key:"izxlao"}]]};i.node;let o=(0,t.default)(i);e.s(["Mail",0,o],96315)}])

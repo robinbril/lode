@@ -1,0 +1,2 @@
+// Module 791607
+{"use strict";var t=e.i(843476);e.i(444955);var r=e.i(124547);e.s(["FeaturesStepsPreview",0,function(){return(0,t.jsx)("div",{className:"w-full",children:(0,t.jsx)(r.FeaturesSteps,{backgroundImage:"/features/courtyard-sketch.webp"})})}])},42172,function(e){e.n(e.i(791607))}])

@@ -1,0 +1,2 @@
+// Module 593213
+{"use strict";var t=e.i(843476);e.i(168038);var i=e.i(669614),M=e.i(390781);e.s(["ModelPickerPreview",0,function(){return(0,t.jsx)("div",{className:"flex w-full items-center justify-center p-6",children:(0,t.jsx)(i.ModelPicker,{models:M.SAMPLE_MODELS,defaultValue:"claude-sonnet-5"})})},"ModelPickerRailPreview",0,function(){return(0,t.jsx)("div",{className:"flex w-full items-center justify-center p-6",children:(0,t.jsx)(i.ModelPicker,{models:M.SAMPLE_MODELS,defaultValue:"gpt-5.4",variant:"provider-rail"})})}])},76284,function(e){e.n(e.i(593213))}])

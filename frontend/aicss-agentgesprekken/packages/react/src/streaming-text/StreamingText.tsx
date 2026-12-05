@@ -22,3 +22,4 @@ export function StreamingText({ text }: { text: string }) {
     </p>
   );
 }
+

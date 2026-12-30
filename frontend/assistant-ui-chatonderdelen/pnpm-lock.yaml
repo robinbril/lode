@@ -7416,7 +7416,7 @@ importers:
         version: link:../../packages/react
       '@assistant-ui/react-harness-sdk':
         specifier: file:vendor/assistant-ui-react-harness-sdk-0.0.2.tgz
-        version: file:templates/cloud-harness/vendor/assistant-ui-react-harness-sdk-0.0.2.tgz(@assistant-ui/core@packages+core)(@assistant-ui/react@packages+react)(@assistant-ui/store@packages+store)(@assistant-ui/tap@packages+tap)(harness-sdk@file:templates/cloud-harness/vendor/harness-sdk-0.3.1.tgz(@assistant-ui/tap@packages+tap)(ai@7.0.153(zod@4.6.7))(react@19.3.1)(statewire@file:templates/cloud-harness/vendor/statewire-0.19.3.tgz(@assistant-ui/tap@packages+tap)(react@19.3.1)))(next@16.4.5(@babel/core@8.0.9)(@opentelemetry/api@1.10.0)(@playwright/test@1.64.1)(@types/node@26.6.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        version: file:templates/cloud-harness/vendor/assistant-ui-react-harness-sdk-0.0.2.tgz(@assistant-ui/core@packages+core)(@assistant-ui/react@packages+react)(@assistant-ui/store@packages+store)(@assistant-ui/tap@packages+tap)(harness-sdk@file:templates/cloud-harness/vendor/harness-sdk-0.3.1.tgz(@assistant-ui/tap@packages+tap)(react@19.3.1)(statewire@file:templates/cloud-harness/vendor/statewire-0.19.3.tgz(@assistant-ui/tap@packages+tap)(react@19.3.1))(zod@4.6.7))(next@16.4.5(@babel/core@8.0.9)(@opentelemetry/api@1.10.0)(@playwright/test@1.64.1)(@types/node@26.6.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@assistant-ui/react-markdown':
         specifier: workspace:*
         version: link:../../packages/react-markdown
@@ -7443,7 +7443,7 @@ importers:
         version: 0.5.0
       harness-sdk:
         specifier: file:vendor/harness-sdk-0.3.1.tgz
-        version: file:templates/cloud-harness/vendor/harness-sdk-0.3.1.tgz(@assistant-ui/tap@packages+tap)(ai@7.0.153(zod@4.6.7))(react@19.3.1)(statewire@file:templates/cloud-harness/vendor/statewire-0.19.3.tgz(@assistant-ui/tap@packages+tap)(react@19.3.1))
+        version: file:templates/cloud-harness/vendor/harness-sdk-0.3.1.tgz(@assistant-ui/tap@packages+tap)(react@19.3.1)(statewire@file:templates/cloud-harness/vendor/statewire-0.19.3.tgz(@assistant-ui/tap@packages+tap)(react@19.3.1))(zod@4.6.7)
       lucide-react:
         specifier: ^1.61.0
         version: 1.61.0(@types/react@19.3.0)(react@19.3.1)
@@ -17542,6 +17542,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -18768,12 +18769,8 @@ packages:
     version: 0.3.1
     peerDependencies:
       '@assistant-ui/tap': ^0.9.6
-      ai: ^7.0.40
       react: ^18 || ^19
       statewire: ^0.19.0
-    peerDependenciesMeta:
-      ai:
-        optional: true
 
   has-flag@3.0.0:
     resolution: {integrity: sha512-sKJf1+ceQBr4SMkvQnBDNDtf4TXpVhVGateu0t918bl30FnbE2m4vNLX+VWe/dpjlb+HugGYzW7uQXH98HPEYw==}
@@ -23515,8 +23512,8 @@ packages:
     engines: {node: '>=16.20.0'}
     hasBin: true
 
-  ua-parser-js@1.0.41:
-    resolution: {integrity: sha512-LbBDqdIC5s8iROCUjMbW1f5dJQTEFB1+KO9ogbvlb3nm9n4YHa5p4KTvFPWvh2Hs8gZMBuiB1/8+pdfe/tDPug==}
+  ua-parser-js@1.0.42:
+    resolution: {integrity: sha512-aJEnHmvqbgJ9BB5LNNApWxdALWqKVLqCJI5hYeDTO63gGhcHbS9dPcn77WoaFE6vkXTX/5P21yuM/G39p3r4Pg==}
     hasBin: true
 
   uc.micro@3.0.0:
@@ -24839,13 +24836,13 @@ snapshots:
       is-potential-custom-element-name: 1.0.1
       lru-cache: 11.5.3
 
-  '@assistant-ui/react-harness-sdk@file:templates/cloud-harness/vendor/assistant-ui-react-harness-sdk-0.0.2.tgz(@assistant-ui/core@packages+core)(@assistant-ui/react@packages+react)(@assistant-ui/store@packages+store)(@assistant-ui/tap@packages+tap)(harness-sdk@file:templates/cloud-harness/vendor/harness-sdk-0.3.1.tgz(@assistant-ui/tap@packages+tap)(ai@7.0.153(zod@4.6.7))(react@19.3.1)(statewire@file:templates/cloud-harness/vendor/statewire-0.19.3.tgz(@assistant-ui/tap@packages+tap)(react@19.3.1)))(next@16.4.5(@babel/core@8.0.9)(@opentelemetry/api@1.10.0)(@playwright/test@1.64.1)(@types/node@26.6.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@assistant-ui/react-harness-sdk@file:templates/cloud-harness/vendor/assistant-ui-react-harness-sdk-0.0.2.tgz(@assistant-ui/core@packages+core)(@assistant-ui/react@packages+react)(@assistant-ui/store@packages+store)(@assistant-ui/tap@packages+tap)(harness-sdk@file:templates/cloud-harness/vendor/harness-sdk-0.3.1.tgz(@assistant-ui/tap@packages+tap)(react@19.3.1)(statewire@file:templates/cloud-harness/vendor/statewire-0.19.3.tgz(@assistant-ui/tap@packages+tap)(react@19.3.1))(zod@4.6.7))(next@16.4.5(@babel/core@8.0.9)(@opentelemetry/api@1.10.0)(@playwright/test@1.64.1)(@types/node@26.6.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@assistant-ui/core': link:packages/core
       '@assistant-ui/react': link:packages/react
       '@assistant-ui/store': link:packages/store
       '@assistant-ui/tap': link:packages/tap
-      harness-sdk: file:templates/cloud-harness/vendor/harness-sdk-0.3.1.tgz(@assistant-ui/tap@packages+tap)(ai@7.0.153(zod@4.6.7))(react@19.3.1)(statewire@file:templates/cloud-harness/vendor/statewire-0.19.3.tgz(@assistant-ui/tap@packages+tap)(react@19.3.1))
+      harness-sdk: file:templates/cloud-harness/vendor/harness-sdk-0.3.1.tgz(@assistant-ui/tap@packages+tap)(react@19.3.1)(statewire@file:templates/cloud-harness/vendor/statewire-0.19.3.tgz(@assistant-ui/tap@packages+tap)(react@19.3.1))(zod@4.6.7)
       react: 19.3.1
     optionalDependencies:
       next: 16.4.5(@babel/core@8.0.9)(@opentelemetry/api@1.10.0)(@playwright/test@1.64.1)(@types/node@26.6.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -36792,7 +36789,7 @@ snapshots:
       object-assign: 4.1.1
       promise: 7.3.1
       setimmediate: 1.0.5
-      ua-parser-js: 1.0.41
+      ua-parser-js: 1.0.42
     transitivePeerDependencies:
       - encoding
 
@@ -37421,13 +37418,15 @@ snapshots:
 
   harfbuzzjs@0.10.0: {}
 
-  harness-sdk@file:templates/cloud-harness/vendor/harness-sdk-0.3.1.tgz(@assistant-ui/tap@packages+tap)(ai@7.0.153(zod@4.6.7))(react@19.3.1)(statewire@file:templates/cloud-harness/vendor/statewire-0.19.3.tgz(@assistant-ui/tap@packages+tap)(react@19.3.1)):
+  harness-sdk@file:templates/cloud-harness/vendor/harness-sdk-0.3.1.tgz(@assistant-ui/tap@packages+tap)(react@19.3.1)(statewire@file:templates/cloud-harness/vendor/statewire-0.19.3.tgz(@assistant-ui/tap@packages+tap)(react@19.3.1))(zod@4.6.7):
     dependencies:
       '@assistant-ui/tap': link:packages/tap
       react: 19.3.1
       statewire: file:templates/cloud-harness/vendor/statewire-0.19.3.tgz(@assistant-ui/tap@packages+tap)(react@19.3.1)
     optionalDependencies:
       ai: 7.0.153(zod@4.6.7)
+    transitivePeerDependencies:
+      - zod
 
   has-flag@3.0.0: {}
 
@@ -44066,7 +44065,7 @@ snapshots:
       '@typescript/typescript-win32-arm64': 7.0.2
       '@typescript/typescript-win32-x64': 7.0.2
 
-  ua-parser-js@1.0.41: {}
+  ua-parser-js@1.0.42: {}
 
   uc.micro@3.0.0: {}
 
